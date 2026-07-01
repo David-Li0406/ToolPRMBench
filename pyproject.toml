@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "toolprmbench"
+version = "0.1.0"
+description = "Evaluating and advancing process reward models for tool-using agents."
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+dependencies = [
+    "tqdm>=4.65",
+    "numpy>=1.24",
+]
+
+[project.optional-dependencies]
+local = ["torch>=2.1", "transformers>=4.44", "vllm>=0.6.0"]
+api = ["openai>=1.30", "anthropic>=0.34", "google-generativeai>=0.7", "together>=1.2", "requests>=2.31"]
+
+[project.scripts]
+toolprmbench-eval = "toolprmbench.evaluate:main"
+
+[tool.setuptools.packages.find]
+include = ["toolprmbench*"]

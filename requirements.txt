@@ -1,0 +1,15 @@
+# Core
+tqdm>=4.65
+numpy>=1.24
+
+# Local model evaluation (HF transformers / offline vLLM)
+torch>=2.1
+transformers>=4.44
+vllm>=0.6.0
+
+# Hosted-API / vLLM-served generation (optional, per provider)
+openai>=1.30
+anthropic>=0.34
+google-generativeai>=0.7
+together>=1.2
+requests>=2.31

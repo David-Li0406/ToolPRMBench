@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Local reference material (kept out of the public repo)
+toolprmbench.zip
+*.pdf
+
+# Logs and Slurm output
+*.log
+slurm-*.out
+
+# Model / HF caches
+hf_cache/
+*.safetensors
+*.bin
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
